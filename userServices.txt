@@ -1,2 +1,4 @@
 user services was createds
 processing the data
+
+create an avatar for user
